@@ -46,5 +46,3 @@ Video-Rental-Inventory-System/
 ## Result
 The Video Rental Inventory System was successfully implemented in Java. The application performs video management operations through a menu-driven interface using Object-Oriented Programming concepts.
 
-## Author
-Christina
